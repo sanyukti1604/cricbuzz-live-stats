@@ -1,0 +1,780 @@
+{
+    "typeMatches": [
+        {
+            "matchType": "Domestic",
+            "seriesMatches": [
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 9360,
+                        "seriesName": "County Championship Division One 2025",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 113199,
+                                    "seriesId": 9360,
+                                    "seriesName": "County Championship Division One 2025",
+                                    "matchDesc": "56th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps",
+                                    "team1": {
+                                        "teamId": 141,
+                                        "teamName": "Durham",
+                                        "teamSName": "DUR",
+                                        "imageId": 172208
+                                    },
+                                    "team2": {
+                                        "teamId": 152,
+                                        "teamName": "Essex",
+                                        "teamSName": "ESS",
+                                        "imageId": 172219
+                                    },
+                                    "venueInfo": {
+                                        "id": 118,
+                                        "ground": "County Ground",
+                                        "city": "Chelmsford",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.731580",
+                                        "longitude": "0.469004"
+                                    },
+                                    "currBatTeamId": 141,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 316,
+                                            "wickets": 8,
+                                            "overs": 95.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113211,
+                                    "seriesId": 9360,
+                                    "seriesName": "County Championship Division One 2025",
+                                    "matchDesc": "59th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps - Sussex trail by 184 runs",
+                                    "team1": {
+                                        "teamId": 153,
+                                        "teamName": "Hampshire",
+                                        "teamSName": "HAM",
+                                        "imageId": 172220
+                                    },
+                                    "team2": {
+                                        "teamId": 41,
+                                        "teamName": "Sussex",
+                                        "teamSName": "SUS",
+                                        "imageId": 172148
+                                    },
+                                    "venueInfo": {
+                                        "id": 292,
+                                        "ground": "County Ground",
+                                        "city": "Hove",
+                                        "timezone": "+01:00",
+                                        "latitude": "50.830995",
+                                        "longitude": "-0.163522"
+                                    },
+                                    "currBatTeamId": 41,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 226,
+                                            "wickets": 10,
+                                            "overs": 71.3
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 42,
+                                            "wickets": 3,
+                                            "overs": 21.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113202,
+                                    "seriesId": 9360,
+                                    "seriesName": "County Championship Division One 2025",
+                                    "matchDesc": "57th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps",
+                                    "team1": {
+                                        "teamId": 119,
+                                        "teamName": "Somerset",
+                                        "teamSName": "SOM",
+                                        "imageId": 172199
+                                    },
+                                    "team2": {
+                                        "teamId": 146,
+                                        "teamName": "Yorkshire",
+                                        "teamSName": "YORKS",
+                                        "imageId": 172213
+                                    },
+                                    "venueInfo": {
+                                        "id": 223,
+                                        "ground": "The Cooper Associates County Ground",
+                                        "city": "Taunton",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.018913",
+                                        "longitude": "3.100894"
+                                    },
+                                    "currBatTeamId": 119,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 155,
+                                            "wickets": 3,
+                                            "overs": 41.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113217,
+                                    "seriesId": 9360,
+                                    "seriesName": "County Championship Division One 2025",
+                                    "matchDesc": "60th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps - Nottinghamshire trail by 136 runs",
+                                    "team1": {
+                                        "teamId": 147,
+                                        "teamName": "Worcestershire",
+                                        "teamSName": "WORCS",
+                                        "imageId": 172214
+                                    },
+                                    "team2": {
+                                        "teamId": 139,
+                                        "teamName": "Nottinghamshire",
+                                        "teamSName": "NOTTS",
+                                        "imageId": 172206
+                                    },
+                                    "venueInfo": {
+                                        "id": 225,
+                                        "ground": "New Road",
+                                        "city": "Worcester",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.189294",
+                                        "longitude": "-2.2268"
+                                    },
+                                    "currBatTeamId": 139,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 182,
+                                            "wickets": 10,
+                                            "overs": 52.5
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 46,
+                                            "wickets": 1,
+                                            "overs": 15.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113208,
+                                    "seriesId": 9360,
+                                    "seriesName": "County Championship Division One 2025",
+                                    "matchDesc": "58th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps - Warwickshire trail by 114 runs",
+                                    "team1": {
+                                        "teamId": 148,
+                                        "teamName": "Surrey",
+                                        "teamSName": "SUR",
+                                        "imageId": 172215
+                                    },
+                                    "team2": {
+                                        "teamId": 140,
+                                        "teamName": "Warwickshire",
+                                        "teamSName": "WARKS",
+                                        "imageId": 172207
+                                    },
+                                    "venueInfo": {
+                                        "id": 12,
+                                        "ground": "Kennington Oval",
+                                        "city": "London",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.48368",
+                                        "longitude": "-0.114885"
+                                    },
+                                    "currBatTeamId": 140,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 246,
+                                            "wickets": 10,
+                                            "overs": 59.5
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 132,
+                                            "wickets": 4,
+                                            "overs": 35.6
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 9557,
+                        "seriesName": "New Zealand A tour of South Africa, 2025",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 116495,
+                                    "seriesId": 9557,
+                                    "seriesName": "New Zealand A tour of South Africa, 2025",
+                                    "matchDesc": "1st Unofficial Test",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757232000000",
+                                    "endDate": "1757516400000",
+                                    "state": "Stumps",
+                                    "status": "Day 2: Stumps - South Africa A trail by 470 runs",
+                                    "team1": {
+                                        "teamId": 80,
+                                        "teamName": "New Zealand A",
+                                        "teamSName": "NZA",
+                                        "imageId": 172174
+                                    },
+                                    "team2": {
+                                        "teamId": 268,
+                                        "teamName": "South Africa A",
+                                        "teamSName": "RSAA",
+                                        "imageId": 172321
+                                    },
+                                    "venueInfo": {
+                                        "id": 102,
+                                        "ground": "Senwes Park",
+                                        "city": "Potchefstroom",
+                                        "timezone": "+02:00",
+                                        "latitude": "-26.695565",
+                                        "longitude": "27.100691"
+                                    },
+                                    "currBatTeamId": 268,
+                                    "seriesStartDt": "1756425600000",
+                                    "seriesEndDt": "1758153600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 607,
+                                            "wickets": 7,
+                                            "overs": 128.5
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 137,
+                                            "wickets": 3,
+                                            "overs": 28.6
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 9369,
+                        "seriesName": "County Championship Division Two 2025",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 113607,
+                                    "seriesId": 9369,
+                                    "seriesName": "County Championship Division Two 2025",
+                                    "matchDesc": "45th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps",
+                                    "team1": {
+                                        "teamId": 151,
+                                        "teamName": "Gloucestershire",
+                                        "teamSName": "GLOUCS",
+                                        "imageId": 172218
+                                    },
+                                    "team2": {
+                                        "teamId": 145,
+                                        "teamName": "Leicestershire",
+                                        "teamSName": "LEIC",
+                                        "imageId": 172212
+                                    },
+                                    "venueInfo": {
+                                        "id": 222,
+                                        "ground": "Grace Road",
+                                        "city": "Leicester",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.607861",
+                                        "longitude": "-1.142709"
+                                    },
+                                    "currBatTeamId": 151,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 382,
+                                            "wickets": 7,
+                                            "overs": 95.5
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113625,
+                                    "seriesId": 9369,
+                                    "seriesName": "County Championship Division Two 2025",
+                                    "matchDesc": "48th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps - Lancashire trail by 274 runs",
+                                    "team1": {
+                                        "teamId": 150,
+                                        "teamName": "Kent",
+                                        "teamSName": "KENT",
+                                        "imageId": 172217
+                                    },
+                                    "team2": {
+                                        "teamId": 143,
+                                        "teamName": "Lancashire",
+                                        "teamSName": "LANCS",
+                                        "imageId": 172210
+                                    },
+                                    "venueInfo": {
+                                        "id": 67,
+                                        "ground": "St Lawrence Ground",
+                                        "city": "Canterbury",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.267447",
+                                        "longitude": "1.091621"
+                                    },
+                                    "currBatTeamId": 143,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 293,
+                                            "wickets": 10,
+                                            "overs": 85.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 19,
+                                            "overs": 7.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113613,
+                                    "seriesId": 9369,
+                                    "seriesName": "County Championship Division Two 2025",
+                                    "matchDesc": "46th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps - Middlesex trail by 271 runs",
+                                    "team1": {
+                                        "teamId": 144,
+                                        "teamName": "Derbyshire",
+                                        "teamSName": "DERBY",
+                                        "imageId": 172211
+                                    },
+                                    "team2": {
+                                        "teamId": 74,
+                                        "teamName": "Middlesex",
+                                        "teamSName": "MDX",
+                                        "imageId": 172170
+                                    },
+                                    "venueInfo": {
+                                        "id": 19,
+                                        "ground": "Lord's",
+                                        "city": "London",
+                                        "timezone": "+01:00",
+                                        "latitude": "51.529488",
+                                        "longitude": "-0.172926"
+                                    },
+                                    "currBatTeamId": 74,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 283,
+                                            "wickets": 10,
+                                            "overs": 86.4
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 12,
+                                            "overs": 6.6
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 113616,
+                                    "seriesId": 9369,
+                                    "seriesName": "County Championship Division Two 2025",
+                                    "matchDesc": "47th Match",
+                                    "matchFormat": "TEST",
+                                    "startDate": "1757323800000",
+                                    "endDate": "1757608200000",
+                                    "state": "Stumps",
+                                    "status": "Day 1: Stumps",
+                                    "team1": {
+                                        "teamId": 149,
+                                        "teamName": "Glamorgan",
+                                        "teamSName": "GLAM",
+                                        "imageId": 172216
+                                    },
+                                    "team2": {
+                                        "teamId": 142,
+                                        "teamName": "Northamptonshire",
+                                        "teamSName": "NHNTS",
+                                        "imageId": 172209
+                                    },
+                                    "venueInfo": {
+                                        "id": 119,
+                                        "ground": "County Ground",
+                                        "city": "Northampton",
+                                        "timezone": "+01:00",
+                                        "latitude": "52.248160",
+                                        "longitude": "-0.871060"
+                                    },
+                                    "currBatTeamId": 149,
+                                    "seriesStartDt": "1743638400000",
+                                    "seriesEndDt": "1759017600000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Stumps"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 367,
+                                            "wickets": 6,
+                                            "overs": 95.6
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "matchType": "Women",
+            "seriesMatches": [
+                {
+                    "seriesAdWrapper": {
+                        "seriesId": 10702,
+                        "seriesName": "ICC Womens T20 World Cup East Asia Pacific Qualifier 2025",
+                        "matches": [
+                            {
+                                "matchInfo": {
+                                    "matchId": 131746,
+                                    "seriesId": 10702,
+                                    "seriesName": "ICC Womens T20 World Cup East Asia Pacific Qualifier 2025",
+                                    "matchDesc": "3rd Match, Group A",
+                                    "matchFormat": "T20",
+                                    "startDate": "1757381400000",
+                                    "endDate": "1757394000000",
+                                    "state": "Toss",
+                                    "status": "Indonesia Women opt to bowl",
+                                    "team1": {
+                                        "teamId": 484,
+                                        "teamName": "Indonesia Women",
+                                        "teamSName": "IDNW",
+                                        "imageId": 172532
+                                    },
+                                    "team2": {
+                                        "teamId": 506,
+                                        "teamName": "Vanuatu Women",
+                                        "teamSName": "VANW",
+                                        "imageId": 172555
+                                    },
+                                    "venueInfo": {
+                                        "id": 1438120,
+                                        "ground": "Albert Park 1",
+                                        "city": "Suva",
+                                        "timezone": "+12:00",
+                                        "latitude": "-18.1472049",
+                                        "longitude": "178.4223645"
+                                    },
+                                    "isTournament": true,
+                                    "seriesStartDt": "1757289600000",
+                                    "seriesEndDt": "1757980800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Toss"
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 131752,
+                                    "seriesId": 10702,
+                                    "seriesName": "ICC Womens T20 World Cup East Asia Pacific Qualifier 2025",
+                                    "matchDesc": "4th Match, Group B",
+                                    "matchFormat": "T20",
+                                    "startDate": "1757381400000",
+                                    "endDate": "1757394000000",
+                                    "state": "Toss",
+                                    "status": "Samoa Women opt to bowl",
+                                    "team1": {
+                                        "teamId": 482,
+                                        "teamName": "Samoa Women",
+                                        "teamSName": "WSMW",
+                                        "imageId": 172530
+                                    },
+                                    "team2": {
+                                        "teamId": 1514,
+                                        "teamName": "Philippines Women",
+                                        "teamSName": "PHIW",
+                                        "imageId": 307469
+                                    },
+                                    "venueInfo": {
+                                        "id": 1438123,
+                                        "ground": "Albert Park 2",
+                                        "city": "Suva",
+                                        "timezone": "+12:00",
+                                        "latitude": "-18.1471997",
+                                        "longitude": "178.4200685"
+                                    },
+                                    "isTournament": true,
+                                    "seriesStartDt": "1757289600000",
+                                    "seriesEndDt": "1757980800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Toss"
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 131735,
+                                    "seriesId": 10702,
+                                    "seriesName": "ICC Womens T20 World Cup East Asia Pacific Qualifier 2025",
+                                    "matchDesc": "1st Match, Group A",
+                                    "matchFormat": "T20",
+                                    "startDate": "1757367000000",
+                                    "endDate": "1757379600000",
+                                    "state": "Complete",
+                                    "status": "Fiji Women won by 9 wkts",
+                                    "team1": {
+                                        "teamId": 1754,
+                                        "teamName": "Cook Islands Women",
+                                        "teamSName": "CISW",
+                                        "imageId": 341074
+                                    },
+                                    "team2": {
+                                        "teamId": 1181,
+                                        "teamName": "Fiji Women",
+                                        "teamSName": "FIJIW",
+                                        "imageId": 248411
+                                    },
+                                    "venueInfo": {
+                                        "id": 1438120,
+                                        "ground": "Albert Park 1",
+                                        "city": "Suva",
+                                        "timezone": "+12:00",
+                                        "latitude": "-18.1472049",
+                                        "longitude": "178.4223645"
+                                    },
+                                    "currBatTeamId": 1181,
+                                    "seriesStartDt": "1757289600000",
+                                    "seriesEndDt": "1757980800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 114,
+                                            "wickets": 6,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 115,
+                                            "wickets": 1,
+                                            "overs": 17.2
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "matchInfo": {
+                                    "matchId": 131741,
+                                    "seriesId": 10702,
+                                    "seriesName": "ICC Womens T20 World Cup East Asia Pacific Qualifier 2025",
+                                    "matchDesc": "2nd Match, Group B",
+                                    "matchFormat": "T20",
+                                    "startDate": "1757367000000",
+                                    "endDate": "1757379600000",
+                                    "state": "Complete",
+                                    "status": "Papua New Guinea Women won by 45 runs",
+                                    "team1": {
+                                        "teamId": 390,
+                                        "teamName": "Papua New Guinea Women",
+                                        "teamSName": "PNGW",
+                                        "imageId": 172443
+                                    },
+                                    "team2": {
+                                        "teamId": 487,
+                                        "teamName": "Japan Women",
+                                        "teamSName": "JPNW",
+                                        "imageId": 248419
+                                    },
+                                    "venueInfo": {
+                                        "id": 1438123,
+                                        "ground": "Albert Park 2",
+                                        "city": "Suva",
+                                        "timezone": "+12:00",
+                                        "latitude": "-18.1471997",
+                                        "longitude": "178.4200685"
+                                    },
+                                    "currBatTeamId": 390,
+                                    "seriesStartDt": "1757289600000",
+                                    "seriesEndDt": "1757980800000",
+                                    "isTimeAnnounced": true,
+                                    "stateTitle": "Complete"
+                                },
+                                "matchScore": {
+                                    "team1Score": {
+                                        "inngs1": {
+                                            "inningsId": 1,
+                                            "runs": 139,
+                                            "wickets": 4,
+                                            "overs": 19.6
+                                        }
+                                    },
+                                    "team2Score": {
+                                        "inngs1": {
+                                            "inningsId": 2,
+                                            "runs": 94,
+                                            "wickets": 10,
+                                            "overs": 19.5
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "ad": {
+                        "name": "native_matches",
+                        "layout": "native_large",
+                        "position": 4
+                    }
+                }
+            ]
+        }
+    ],
+    "filters": {
+        "matchType": [
+            "International",
+            "League",
+            "Domestic",
+            "Women"
+        ]
+    },
+    "appIndex": {
+        "seoTitle": "Live Cricket Score - Scorecard and Match Results",
+        "webURL": "www.cricbuzz.com/live-cricket-scores/"
+    },
+    "responseLastUpdated": "1757393165"
+}
